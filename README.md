@@ -6,6 +6,8 @@ The notebooks are written primarily for **Kaggle** (they use `/kaggle/input` and
 
 ## Experiment results (from saved notebook outputs)
 
+All outputs (tables, plots, logs, and rendered media) are contained in the `.ipynb` notebooks.
+
 ### Training (Ultralytics validation during training)
 
 Metrics below are the final validation summary printed at the end of training (VisDrone DET val: 548 images / 38,759 instances).
